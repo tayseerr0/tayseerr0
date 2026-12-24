@@ -4,6 +4,13 @@ I'm a Computer Engineering student at **Birzeit University**, currently on an **
 
 ## Selected projects
 
+### [FinFlow](https://github.com/tayseerr0/finflow): multi-agent market economy
+`Python` `LangGraph` `Gemini API` `FastAPI` `Docker`
+
+An island economy where LangGraph agents compete in Dutch auctions, manage money and food, and can starve. Agents only advise: the code checks every bid before it settles, and seeded local runs can be replayed step by step.
+
+Across 100 live model decisions, one retry raised usable responses from 82 to 96. The project began as a two-person university assignment, in which I led the technical direction and built the LangGraph auction.
+
 ### [SAFAD](https://github.com/tayseerr0/safad-sales-warehouse-system): sales and warehouse system
 `Java` `JavaFX` `MySQL` `JDBC`
 
